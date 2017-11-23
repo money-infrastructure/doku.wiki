@@ -1,0 +1,2 @@
+= Geldinfrastruktur - Vollgeld und Bankdienste ohne Banken
+Die Geldinfrastruktur ist als eine globale Infrastruktur für Bankdienste in jede beliebige Währung konzipiert und wandelt z.B. Euros in Vollgeld-Krypto-Euros um. Die Geldinfrastruktur besteht aus basisdemokratisch beschlossenen Standards und OpenSource-Programmen, die auf Hardware der Nutzer laufen.
