@@ -8,4 +8,4 @@ Für den Anwender erscheint die Geldinfrastruktur wie eine Mischung aus Online-B
 
 Im Gegensatz zum Geld auf einem Girokonto bei einer Bank ist das Geld in der Geldinfrastruktur vollwertiges Zentralbankgeld (= Vollgeld) und in der Qualität vergleichbar mit Bargeld und somit sicher im Falle von Finanzkrisen.
 
-image::../images/GI.039.png
+image::https://github.com/money-infrastructure/doku/blob/master/images/GI.039.png[Geldinfrastruktur]
