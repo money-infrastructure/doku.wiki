@@ -1,0 +1,2 @@
+= Architektur der Geldinfrastruktur
+image::../images/GI.039.png[Übersicht der Geldinfrastruktur]
