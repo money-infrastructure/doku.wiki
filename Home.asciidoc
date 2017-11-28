@@ -7,3 +7,5 @@ Die Geldinfrastruktur ist für die Menschen und die Realwirtschaft und funktioni
 Für den Anwender erscheint die Geldinfrastruktur wie eine Mischung aus Online-Banking und PayPal nur mit dem Unterschied, dass er seine Konten selbst anlegt und verwaltet. Die Geldinfrastruktur überträgt Zahlungen, stellt Bankdienste bereit und verhindert, dass Nutzer ihre eigenen oder fremde Konten manipuliert.
 
 Im Gegensatz zum Geld auf einem Girokonto bei einer Bank ist das Geld in der Geldinfrastruktur vollwertiges Zentralbankgeld (= Vollgeld) und in der Qualität vergleichbar mit Bargeld und somit sicher im Falle von Finanzkrisen.
+
+image::../images/GI.039.png
