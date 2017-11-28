@@ -1,2 +1,14 @@
 = Architektur der Geldinfrastruktur
-image::../images/GI.039.png[Übersicht der Geldinfrastruktur]
+
+Technisch gesehen ist die *Geldinfrastruktur* eine Infrastruktur zur
+
+. Begründung
+. Herstellung,
+. Übertragung,
+. Erfüllung und dem
+. Nachweis
+
+von *Ansprüchen auf Geld* und **anderen Rechten**. Die Geldinfrastruktur macht aus dem Geld einer beliebigen Währung Kryptovollgeld.
+
+Die funktionalen Komponenten sind ein *Wertrechte-Managementsystem* und ein **Wertrechte-Nachweissystem**.
+
