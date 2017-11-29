@@ -1,4 +1,5 @@
 = Architektur der Geldinfrastruktur
+include::asciidoc.conf
 
 Technisch gesehen ist die *Geldinfrastruktur* eine Infrastruktur zur
 
@@ -12,3 +13,4 @@ von *Ansprüchen auf Geld* und **anderen Rechten**. Die Geldinfrastruktur macht 
 
 Die funktionalen Komponenten sind ein *Wertrechte-Managementsystem* und ein **Wertrechte-Nachweissystem**.
 
+image::{imagesdir}/GI.042.png
