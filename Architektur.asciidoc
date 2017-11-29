@@ -1,5 +1,5 @@
 = Architektur der Geldinfrastruktur
-include::asciidoc.conf
+include::./asciidoc.conf
 
 Technisch gesehen ist die *Geldinfrastruktur* eine Infrastruktur zur
 
