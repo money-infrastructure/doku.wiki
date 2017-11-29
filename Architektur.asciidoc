@@ -1,3 +1,4 @@
+
 :uri-org: https://github.com/money-infrastructure
 :uri-repo: {uri-org}/doku
 :imagesdir: {uri-repo}/blob/master/images
