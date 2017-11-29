@@ -1,3 +1,4 @@
+
 :uri-org: https://github.com/money-infrastructure
 :uri-repo: {uri-org}/doku
 :imagesdir: {uri-repo}/blob/master/images
@@ -14,4 +15,4 @@ von *Ansprüchen auf Geld* und **anderen Rechten**. Die Geldinfrastruktur macht 
 
 Die funktionalen Komponenten sind ein *Wertrechte-Managementsystem* und ein **Wertrechte-Nachweissystem**.
 
-image::{imagesdir}/GI.042.png
+image::{imagesdir}/GI.042.png[Funktionale Komponenten]
