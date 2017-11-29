@@ -10,7 +10,7 @@ Technisch gesehen ist die *Geldinfrastruktur* eine Infrastruktur zur
 . Erfüllung und dem
 . Nachweis
 
-von *Ansprüchen auf Geld* und **anderen Rechten**. Die Geldinfrastruktur macht aus dem Geld einer beliebigen Währung Kryptovollgeld.
+von *Ansprüchen auf Geld* und **anderen Rechten**. Die Geldinfrastruktur macht aus dem Geld einer beliebigen Währung Kryptovollgeld. Durch die Einbeziehung anderer Rechte wird die Geldinfrastruktur zu einem universellen Instrument zur Verwaltung des Vermögens einer natürlichen oder juristischen Person.
 
 Die funktionalen Komponenten sind ein *Wertrechte-Managementsystem* und ein **Wertrechte-Nachweissystem**.
 
