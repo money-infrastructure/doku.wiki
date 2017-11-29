@@ -13,6 +13,8 @@ Technisch gesehen ist die *Geldinfrastruktur* eine Infrastruktur zur
 
 von *Ansprüchen auf Geld* und **anderen Rechten**. Die Geldinfrastruktur macht aus dem Geld einer beliebigen Währung Kryptovollgeld. Durch die Einbeziehung anderer Rechte wird die Geldinfrastruktur zu einem universellen Instrument zur Verwaltung des Vermögens einer natürlichen oder juristischen Person.
 
+Im Kern geht es dabei um das Erstellen und die Abwicklung von Verträgen. Eine Zahlung ist dabei eine Transaktion, die z.B. im Rahmen eines Kaufvertrages vom Käufer zu leisten ist. 
+
 Die funktionalen Komponenten sind ein *Wertrechte-Managementsystem* und ein **Wertrechte-Nachweissystem**.
 
 image::{imagesdir}/GI.042.png[Funktionale Komponenten]
