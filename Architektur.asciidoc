@@ -12,4 +12,4 @@ von *Ansprüchen auf Geld* und **anderen Rechten**. Die Geldinfrastruktur macht 
 
 Die funktionalen Komponenten sind ein *Wertrechte-Managementsystem* und ein **Wertrechte-Nachweissystem**.
 
-image::/GI.042.png
+image::{imagedir}/GI.042.png
