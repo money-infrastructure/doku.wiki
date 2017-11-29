@@ -1,7 +1,6 @@
 = Architektur der Geldinfrastruktur
-:uri-org: https://github.com/money-infrastructure
-:uri-repo: {uri-org}/doku
-:imagesdir: {uri-repo}/blob/master/images
+
+include::asciidoc.conf
 
 Technisch gesehen ist die *Geldinfrastruktur* eine Infrastruktur zur
 
